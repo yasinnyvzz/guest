@@ -1,6 +1,7 @@
 ---
-status: READY TO PUBLISH
-planned_publish: 2027-02-03T06:00Z (WordPress: pending DA_AUTH)
+status: SCHEDULED (WordPress)
+planned_publish: 2027-02-03T06:00Z
+wp_post_id: 14917
 series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 21
