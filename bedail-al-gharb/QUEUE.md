@@ -243,7 +243,13 @@ Procurement status vocabulary: RUMOURED · REPORTED · EVALUATED · REQUESTED ·
 | 25 | `25-pakistan-mawridan-lil-silah-al-arabi.md` | 2027-03-03 06:00 UTC | 15787 |
 | 26 | `26-al-difaa-al-jawwi-al-sini-fi-al-khalij.md` | 2027-03-10 06:00 UTC | 15791 |
 
-New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-03-17**.
+| 27 | `27-al-urdun-min-ch-4-ila-f-16.md` | 2027-03-17 06:00 UTC | 16617 |
+| 28 | `28-misr-al-badil-al-orobbi.md` | 2027-03-24 06:00 UTC | 16619 |
+| 29 | `29-al-imarat-baad-tajmid-f-35.md` | 2027-03-31 06:00 UTC | 16621 |
+| 30 | `30-al-hind-mawridan-lil-silah-al-arabi.md` | 2027-04-07 06:00 UTC | 16623 |
+| 31 | `31-janub-afriqiya-wa-hazr-al-dhakhair.md` | 2027-04-14 06:00 UTC | 16625 |
+
+New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-04-21**.
 
 ## Weekly run log
 
@@ -259,7 +265,8 @@ New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-0
 - **2026-11-24:** Wrote #20 (Libya under the UN arms embargo). Finding: the only case in the series with a country-wide OFFICIAL RESTRICTION; Chinese (Feilong-1) and Turkish (TB2) drones were REPORTED at Al Khadim in 2025 from satellite imagery, supplier unknown; 2019 Wing Loong II/UAE remains the UN-attributed case. Could not read the full Panel report S/2026/224 (PDF too large) or the UN/Global Sanctions pages (blocked), so no state-by-state breach list is claimed. Refreshed #3 (publishes 2026-11-25): no Qatar/Kuwait Cheongung contract found; no WordPress change needed. Not scheduled on WordPress: `DA_AUTH` is not set in this environment.
 - **2026-12-01:** Wrote #21 (Morocco defence industry, LOCALIZE OR IMPORT?). Finding: the 18 Nov 2026 royal roadmap ("Morocco Offer", 4bn MAD from the Hassan II Fund, 40% of needs by 2035) is official policy; only the Indian Tata WhAP 8×8 plant (opened 23 Sept 2025) is producing; Baykar's Atlas Defence is disputed in scope (MRO vs production); BlueBird is stalled; no Western restriction found. Updated #19 in the repo (Turkish ratification 277–118 on 5 Nov, presidential approval ~27 Nov, entry-into-force and withdrawal clauses) — pushed to WordPress post 10334 on user request (2026-12-01). Refreshed #5 (publishes 2026-12-02): no new delivery news. #21 scheduled on user request (post 14917).
 - **2026-12-01 (user request):** Batch of five written in parallel and scheduled: #22 Syria (reframed: many agreements, few deliveries), #23 Sudan (Darfur-only UN embargo; re-check embargo status after 11 Dec 2026 expiry before publication), #24 Russia after Ukraine (reframed: who stayed / who moved away; Saudi Pantsir contract from leaked documents), #25 Pakistan (reframed: Mushshak delivered, no Arab JF-17 contract), #26 Chinese air defence in the Gulf (reframed: no Gulf deal; one Pakistani HQ-9 unit in Saudi Arabia REPORTED). Post IDs 15777–15791.
+- **2026-12-01 (user request, batch 2):** Written in parallel and scheduled: #27 Jordan (reframed: never left Washington), #28 Egypt's European suppliers (Europe replaced Russia as much as the US), #29 UAE after the F-35 freeze (Rafale replaces Mirage; F-35 link is analysis), #30 India (reframed: ammo and armour delivered, BrahMos/Tejas still talks), #31 South Africa (reframed: de facto permit freeze 2019–2020, supplier conceded). Post IDs 16617–16625. Also corrected #1 (Jordan: refusal was of a Predator XP *marketing* licence, per Foreign Policy) and pushed it to post 10298.
 
 ## Next run
 
-Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #27 onward (planned 2027-03-17, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
+Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #32 onward (planned 2027-04-21, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
