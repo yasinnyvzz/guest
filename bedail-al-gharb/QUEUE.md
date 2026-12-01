@@ -253,8 +253,13 @@ Procurement status vocabulary: RUMOURED · REPORTED · EVALUATED · REQUESTED ·
 | 34 | `34-al-jaysh-al-lubnani-musaadat-la-safaqat.md` | 2027-05-05 06:00 UTC | 16690 |
 | 35 | `35-man-yabni-al-sufun-al-harbiya-al-arabiya.md` | 2027-05-12 06:00 UTC | 16694 |
 | 36 | `36-israil-mawridan-lil-silah-al-arabi.md` | 2027-05-19 06:00 UTC | 16697 |
+| 37 | `37-al-bahrain-baad-harb-iran.md` | 2027-05-26 06:00 UTC | 16725 |
+| 38 | `38-al-veto-al-almani-eurofighter-al-saudia.md` | 2027-06-02 06:00 UTC | 16727 |
+| 39 | `39-tunis-bayna-al-musaada-al-amrikiya-wa-turkiya.md` | 2027-06-09 06:00 UTC | 16729 |
+| 40 | `40-kanada-wa-mudarraat-lav-al-saudia.md` | 2027-06-16 06:00 UTC | 16731 |
+| 41 | `41-italia-wa-waqf-tasdir-al-qanabil.md` | 2027-06-23 06:00 UTC | 16733 |
 
-New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-05-26**.
+New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-06-30**.
 
 ## Weekly run log
 
@@ -272,7 +277,8 @@ New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-0
 - **2026-12-01 (user request):** Batch of five written in parallel and scheduled: #22 Syria (reframed: many agreements, few deliveries), #23 Sudan (Darfur-only UN embargo; re-check embargo status after 11 Dec 2026 expiry before publication), #24 Russia after Ukraine (reframed: who stayed / who moved away; Saudi Pantsir contract from leaked documents), #25 Pakistan (reframed: Mushshak delivered, no Arab JF-17 contract), #26 Chinese air defence in the Gulf (reframed: no Gulf deal; one Pakistani HQ-9 unit in Saudi Arabia REPORTED). Post IDs 15777–15791.
 - **2026-12-01 (user request, batch 2):** Written in parallel and scheduled: #27 Jordan (reframed: never left Washington), #28 Egypt's European suppliers (Europe replaced Russia as much as the US), #29 UAE after the F-35 freeze (Rafale replaces Mirage; F-35 link is analysis), #30 India (reframed: ammo and armour delivered, BrahMos/Tejas still talks), #31 South Africa (reframed: de facto permit freeze 2019–2020, supplier conceded). Post IDs 16617–16625. Also corrected #1 (Jordan: refusal was of a Predator XP *marketing* licence, per Foreign Policy) and pushed it to post 10298.
 - **2026-12-01 (user request, batch 3):** Written in parallel and scheduled: #32 Serbia (reframed: ammunition via EDGE, no JV, no Arab Nora), #33 Brazil (Astros history, one UAE C-390 contract), #34 Lebanese army: aid not deals, #35 Who builds Arab warships (reframed), #36 Israel as supplier after Abraham Accords. Post IDs 16684–16697. First attempt hit a Cloudflare 525 (origin down); retried after recovery.
+- **2026-12-01 (user request, batch 4):** Written in parallel and scheduled: #37 Bahrain (reframed: did not diversify), #38 German Eurofighter veto (lifted 2024, no contract), #39 Tunisia (reframed: diversification predates aid cuts), #40 Canada LAV (froze permits, never cancelled), #41 Italy RWM bombs halt (narrow, lifted 2023). Post IDs 16725–16733.
 
 ## Next run
 
-Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #37 onward (planned 2027-05-26, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
+Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #42 onward (planned 2027-06-30, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
