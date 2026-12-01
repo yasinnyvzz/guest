@@ -6,7 +6,7 @@ series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 5
 format: "LOCALIZE OR IMPORT?"
-facts_checked: 2026-10-27
+facts_checked: 2026-12-01
 slug: k9-misr-al-madfaiya-al-koriya-sinaa-misriya
 seo_title: "K9A1EGY في مصر: هل تتحول المدفعية الكورية إلى صناعة مصرية؟"
 meta_description: "عقد بنحو 1.65–1.7 مليار دولار في 2022 لشراء مدافع K9 الكورية وإنتاجها في المصنع 200 بحلوان. ما الذي تسلّمته مصر فعلاً، وما مراحل التوطين، ولماذا لم تكن القصة حظراً أمريكياً؟"

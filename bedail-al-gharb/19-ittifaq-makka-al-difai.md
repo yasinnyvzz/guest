@@ -6,7 +6,7 @@ series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 19
 format: "THE ALTERNATIVE SUPPLIER"
-facts_checked: 2026-11-17
+facts_checked: 2026-12-01
 slug: ittifaq-makka-al-difai-al-saudia-pakistan-turkiya-al-silah
 seo_title: "اتفاق مكة الدفاعي: هل تتحول السعودية وباكستان وتركيا إلى مصدر سلاح بديل؟"
 meta_description: "وُقّع اتفاق مكة الدفاعي المشترك بين السعودية وباكستان وتركيا في أغسطس 2026. ماذا يقول نصّه المعلن، وما المؤكد من صفقات السلاح المرتبطة به (JF-17 وKAAN وAkıncı)، وما الذي يبقى تحليلاً؟"
@@ -45,7 +45,7 @@ secondary_keywords:
 | الاتفاقية الاستراتيجية للدفاع المشترك السعودية–الباكستانية | 17 سبتمبر 2025 | **موقّعة** |
 | اتفاق مكة الدفاعي المشترك (السعودية، باكستان، تركيا) | 7 أغسطس 2026، بيان مشترك | **موقّع** |
 | بند «الاعتداء على أحدنا اعتداء على الجميع» | بحسب الخارجية الباكستانية | **مؤكد** |
-| مصادقة البرلمان التركي | تقرير Washington Post (5 نوفمبر 2026) | **مُبلَّغ عنه (REPORTED)**، ولم نطّلع على النص |
+| مصادقة البرلمان التركي ثم الرئيس | تصويت 5 نوفمبر 2026 (277 مقابل 118)، ثم نشر موافقة أردوغان في الجريدة الرسمية (نحو 27 نوفمبر 2026) | **مؤكد** ([Turkish Minute](https://turkishminute.com/2026/11/27/erdogan-signs-off-on-defense-pact-with-saudi-arabia-pakistan-ahead-of-yemen-talks)) |
 | بنود صناعة دفاعية أو صفقات سلاح في الاتفاق | لم تذكرها التغطيات التي اطلعنا عليها | **غير مثبت** |
 | JF-17C للسعودية | Aviation Week (فبراير 2026): «اهتمام»، وصفقة «قد تصل إلى 4 مليارات دولار» دون مصدر مسمّى | **مُبلَّغ عنه**، لا طلب |
 | مشاركة سعودية في KAAN | مدير TUSAŞ: محادثات «في المراحل الأخيرة» (فبراير 2026) | **مُبلَّغ عنه**، لا عقد حتى 17 نوفمبر 2026 |
@@ -99,7 +99,8 @@ secondary_keywords:
 بحسب ما نُشر:
 - **دفاع جماعي** وتنسيق عسكري وتعاون أمني موسّع.
 - تذكر مصادر مرجعية أن الاتفاق يتألف من **16 مادة** ويسمح بانضمام دول أخرى **بموافقة الأطراف الثلاثة**. وهذا **مُبلَّغ عنه**، إذ لم نطّلع على النص الكامل.
-- وتذكر تقارير تركية أن أي نشر لقوات تركية في السعودية **يحتاج إلى إجراء تشريعي إضافي**.
+- وتذكر تقارير تركية أن أي نشر لقوات تركية في السعودية **يحتاج إلى إجراء تشريعي إضافي**. وقال مسؤولون أتراك لم تُذكر أسماؤهم إن أنقرة تدرس تقديم مساعدة عسكرية للسعودية، لكنها **لن ترسل قوات للقتال في اليمن**.
+- بحسب ما نشرته Turkish Minute عن النص: **يسري الاتفاق** عند إيداع آخر وثيقة تصديق لدى أمانة اللجنة الاستراتيجية والسياسية والدفاعية للدول الثلاث. وهو **غير محدد المدة**، ويجوز الانسحاب منه بعد **10 سنوات** بإشعار كتابي قبل ثلاثة أشهر على الأقل. وكل طرف **يقرر نوع الدعم** الذي يقدّمه، بما في ذلك استخدام الموارد العسكرية.
 - **لا بنود معلنة** عن صفقات سلاح أو إنتاج مشترك.
 
 ## 7. السعر والتمويل
@@ -135,9 +136,10 @@ secondary_keywords:
 
 ## 12. ماذا حدث بعد الاتفاق؟
 
-- **أغسطس–نوفمبر 2026:** صادق البرلمان التركي على الاتفاق بحسب Washington Post (5 نوفمبر 2026).
+- **31 أغسطس 2026:** اجتمعت لجنة الأطراف الثلاثة في إسطنبول واتفقت على أمانة دائمة في السعودية. وفي **5 أكتوبر** عُقد اجتماع طارئ في الرياض للتحضير لنشر عسكري سريع، وسُمّي الفريق الباكستاني المتقاعد نعمان محمود أول أمين عام (بحسب Turkish Minute).
+- **5 نوفمبر 2026:** صادق البرلمان التركي على الاتفاق بـ277 صوتاً مقابل 118، ثم نُشرت موافقة الرئيس أردوغان في الجريدة الرسمية نحو 27 نوفمبر. وجاء ذلك في سياق هجمات حوثية على مدن ومنشآت سعودية منذ تصاعد القتال في يوليو 2026، بحسب التقرير نفسه.
+- **لا صفقات سلاح جديدة** معلنة بين الأطراف الثلاثة حتى 1 ديسمبر 2026.
 - **سبتمبر 2026:** وافقت واشنطن على صفقة F-35 للسعودية، أي **بعد** الاتفاق بستة أسابيع. وهذا يضعف فرضية أن الاتفاق بديل عن واشنطن.
-- **لا صفقات سلاح جديدة** معلنة بين الأطراف الثلاثة.
 
 ## 13. هل تبعه طلب جديد؟
 
@@ -204,6 +206,7 @@ secondary_keywords:
 
 **الاتفاق**
 - Al Jazeera / Reuters — Saudi Arabia, Pakistan and Türkiye sign defence deal amid regional turmoil (7 أغسطس 2026): https://www.aljazeera.com/news/2026/8/7/saudi-%E2%81%A0arabia-pakistan-and-turkiye-sign-defence-deal-amid-regional-turmoil
+- Turkish Minute — Erdoğan signs off on defense pact with Saudi Arabia, Pakistan ahead of Yemen talks (27 نوفمبر 2026): https://turkishminute.com/2026/11/27/erdogan-signs-off-on-defense-pact-with-saudi-arabia-pakistan-ahead-of-yemen-talks
 - Washington Post — Turkish lawmakers approve a 3-nation defense pact with Saudi Arabia and Pakistan (5 نوفمبر 2026، العنوان فقط): https://www.washingtonpost.com/world/2026/11/05/turkish-parliament-debate-defense-pact-pakistan-saudi/618d7532-d960-11f1-930a-e08f8086f5ac_story.html
 - Middle East Eye — Turkey, Saudi Arabia, Pakistan sign defence pact: https://www.middleeasteye.net/news/turkey-saudi-arabia-pakistan-sign-defence-pact-sources-say
 - Gulf News — Explained: Pakistan and Saudi Arabia's watershed defence pact (2025): https://gulfnews.com/amp/story/world%2Fasia%2Fpakistan%2Fexplained-pakistan-and-saudi-arabias-watershed-defence-pact-1.500273947
@@ -219,4 +222,4 @@ secondary_keywords:
 - Quwa — The rise of the "central bloc": how Türkiye and Saudi Arabia may build a new third channel for global defence buyers (فبراير 2026): https://quwa.org/middle-east-military-news/the-rise-of-the-central-bloc-how-turkiye-and-saudi-arabia-may-build-a-new-third-channel-for-global-defence-buyers/
 
 ---
-*آخر تحقق من الحقائق: 17 نوفمبر 2026. سيُحدَّث المقال عند توقيع أي عقد سلاح بين الأطراف الثلاثة، أو نشر النص الكامل للاتفاق، أو انضمام دولة رابعة.*
+*آخر تحقق من الحقائق: 1 ديسمبر 2026 (تحديث: المصادقة التركية وبنود السريان والانسحاب). سيُحدَّث المقال عند توقيع أي عقد سلاح بين الأطراف الثلاثة، أو نشر النص الكامل للاتفاق، أو انضمام دولة رابعة.*
