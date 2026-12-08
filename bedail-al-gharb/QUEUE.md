@@ -258,8 +258,9 @@ Procurement status vocabulary: RUMOURED · REPORTED · EVALUATED · REQUESTED ·
 | 39 | `39-tunis-bayna-al-musaada-al-amrikiya-wa-turkiya.md` | 2027-06-09 06:00 UTC | 16729 |
 | 40 | `40-kanada-wa-mudarraat-lav-al-saudia.md` | 2027-06-16 06:00 UTC | 16731 |
 | 41 | `41-italia-wa-waqf-tasdir-al-qanabil.md` | 2027-06-23 06:00 UTC | 16733 |
+| 42 | `42-al-urdun-ma-tasnauhu-al-sinaa-al-difaiya.md` | 2027-06-30 06:00 UTC (planned) | — READY TO PUBLISH (DA_AUTH not set) |
 
-New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-06-30**.
+New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-06-30 (#42 waiting for DA_AUTH)**.
 
 ## Weekly run log
 
@@ -278,7 +279,8 @@ New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-0
 - **2026-12-01 (user request, batch 2):** Written in parallel and scheduled: #27 Jordan (reframed: never left Washington), #28 Egypt's European suppliers (Europe replaced Russia as much as the US), #29 UAE after the F-35 freeze (Rafale replaces Mirage; F-35 link is analysis), #30 India (reframed: ammo and armour delivered, BrahMos/Tejas still talks), #31 South Africa (reframed: de facto permit freeze 2019–2020, supplier conceded). Post IDs 16617–16625. Also corrected #1 (Jordan: refusal was of a Predator XP *marketing* licence, per Foreign Policy) and pushed it to post 10298.
 - **2026-12-01 (user request, batch 3):** Written in parallel and scheduled: #32 Serbia (reframed: ammunition via EDGE, no JV, no Arab Nora), #33 Brazil (Astros history, one UAE C-390 contract), #34 Lebanese army: aid not deals, #35 Who builds Arab warships (reframed), #36 Israel as supplier after Abraham Accords. Post IDs 16684–16697. First attempt hit a Cloudflare 525 (origin down); retried after recovery.
 - **2026-12-01 (user request, batch 4):** Written in parallel and scheduled: #37 Bahrain (reframed: did not diversify), #38 German Eurofighter veto (lifted 2024, no contract), #39 Tunisia (reframed: diversification predates aid cuts), #40 Canada LAV (froze permits, never cancelled), #41 Italy RWM bombs halt (narrow, lifted 2023). Post IDs 16725–16733.
+- **2026-12-08 (weekly routine):** No new Western denial/licence halt against an Arab buyer found for Nov 1–Dec 8 (only a small $62m Morocco spares notification, 25 Nov). Refreshed #7 (Rafale F4: Jan 2025 was acceptance in France, not delivery → CONTRACTED; Al Fursan flies 7 L-15s at Airshow China 7–13 Dec, no new order). #7 WordPress post 10310 NOT updated: DA_AUTH not set. Wrote #42 Jordan's defence industry (JODDB/JADARA; reframed: not an alternative to the US). READY TO PUBLISH, not scheduled (DA_AUTH not set).
 
 ## Next run
 
-Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #42 onward (planned 2027-06-30, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
+Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #43 onward (planned 2027-07-07 once #42 is scheduled, then weekly). **Before 2027-02-17:** re-check the Darfur embargo after its 11 Dec 2026 expiry and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
