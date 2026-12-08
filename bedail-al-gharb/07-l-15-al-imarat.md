@@ -6,7 +6,7 @@ series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 7
 format: "FROM WEST TO EAST"
-facts_checked: 2026-11-10
+facts_checked: 2026-12-08
 slug: l-15-al-imarat-mudarriba-siniya-f-35
 seo_title: "L-15 في الإمارات: هل اشترت أبوظبي المدرّبة الصينية ردّاً على تعليق F-35؟"
 meta_description: "أعلنت الإمارات في فبراير 2022 نيتها شراء 12 طائرة L-15 صينية بعد شهرين من تعليق محادثات F-35. ماذا تقول الأدلة عن العلاقة بين القرارين؟ وأين ذهبت الطائرات فعلاً؟"
@@ -120,6 +120,7 @@ secondary_keywords:
 - **نوفمبر 2023:** قُدّمت طائرتان في معرض دبي، ولم يتضح هل كان ذلك تسليماً رسمياً أم رمزياً ([This Is Flight](https://thisisflight.net/?p=20451)).
 - **نوفمبر 2025:** أول عرض علني لسبع طائرات بألوان «فرسان الإمارات» في معرض دبي، في أول تغيير لطائرات الفريق منذ 2010.
 - **يوليو 2026:** عرض الفريق في فارنبورو البريطاني ([Khaleej Times](https://www.khaleejtimes.com/uae/jets-displays-uk-farnborough-airshow-2026))، ثم في احتفالات الذكرى الـ250 لاستقلال الولايات المتحدة في جونز بيتش بنيويورك. وصفت Aviation Week ذلك بأنه **أول عرض علني لطائرة عسكرية صينية حديثة في الولايات المتحدة** ([Aviation Week](https://aviationweek.com/defense/aircraft-propulsion/debrief-chinas-unlikely-military-aerospace-debut-us)).
+- **ديسمبر 2026:** وصل الفريق إلى جوهاي في 5 ديسمبر للمشاركة بسبع طائرات في معرض الصين للطيران (7–13 ديسمبر)، وهي أول مرة يعرض فيها L-15 داخل الصين ([China Minutes](https://chinaminutes.com/2026/12/07/airshow-china-2026-new-aircraft-warships)؛ [MigFlug](https://migflug.com/afterburner/al-fursan-zhuhai-airshow-china-2026-l-15e-uae-aerobatic-team/)). لم تذكر التغطية أي طلبية جديدة أو تفعيل لخيار الـ36.
 
 **ما لا نعرفه:** مصير الطائرات الخمس المتبقية، وهل دخلت أي L-15 وحدة تدريب في القوات الجوية.
 
@@ -137,7 +138,7 @@ secondary_keywords:
 
 ## 12. ماذا حدث بعد الصفقة؟
 
-**المسار الغربي لم يُغلق.** تسلّمت الإمارات أول دفعة من رافال F4 في يناير 2025 بحسب وزارة الدفاع ([Dubai Eye](https://dubaieye1038.com/news/local/uae-receives-first-batch-of-rafale-fighter-jets)). ووقّعت العقد الفرنسي في 3 ديسمبر 2021، أي قبل تعليق F-35 بـ11 يوماً ([TWZ](https://www.twz.com/43367/the-uae-has-just-become-the-biggest-export-customer-for-dassaults-rafale-fighter)). **البديل الحقيقي للمقاتلة الأمريكية كان فرنسياً، لا صينياً.**
+**المسار الغربي لم يُغلق.** قبلت الإمارات رسمياً أول دفعة من رافال F4 في يناير 2025 بحسب وزارة الدفاع ([Dubai Eye](https://dubaieye1038.com/news/local/uae-receives-first-batch-of-rafale-fighter-jets))، لكن الطائرات بقيت في مركز اختبارات Dassault بفرنسا، والتسليم إلى القوات الجوية الإماراتية مقرر نهاية 2026 ([Shephard](https://www.shephardmedia.com/news/air-warfare/uae-accepts-first-batch-of-f4-rafale-fighter-jets/)). لم نعثر حتى 8 ديسمبر 2026 على تأكيد لوصولها إلى الإمارات. ووقّعت العقد الفرنسي في 3 ديسمبر 2021، أي قبل تعليق F-35 بـ11 يوماً ([TWZ](https://www.twz.com/43367/the-uae-has-just-become-the-biggest-export-customer-for-dassaults-rafale-fighter)). **البديل الحقيقي للمقاتلة الأمريكية كان فرنسياً، لا صينياً.**
 
 **F-35 ما زالت معلّقة.** في 17 سبتمبر 2026 وافقت واشنطن على بيع 48 طائرة F-35 للسعودية بنحو 24.3 مليار دولار ([The Aviationist](https://theaviationist.com/2026/09/17/u-s-approves-f-35-foreign-military-sale-to-saudi-arabia/))، بينما لم تُستأنف الصفقة الإماراتية علناً. انظر الحلقة 6.
 
@@ -150,7 +151,7 @@ secondary_keywords:
 | خيار الـ36 طائرة L-15 | لا إعلان | **غير مثبت** |
 | L-15 بديلاً لـHawk | قيد التقييم (AIN 2025) | **قُيّم (EVALUATED)** |
 | F-35 | معلّقة منذ ديسمبر 2021 | **لا تقدّم معلن** |
-| رافال F4 | تسليم بدأ 2025 | **مُسلَّم جزئياً (DELIVERED)** |
+| رافال F4 | قبول رسمي للدفعة الأولى في فرنسا (يناير 2025)، والتسليم في الإمارات مقرر نهاية 2026 | **متعاقد عليه، قبول أولي (CONTRACTED)**؛ الوصول إلى الإمارات غير مؤكد بعد |
 
 ## 14. ماذا يعني ذلك لسوق السلاح العربي؟
 
@@ -191,7 +192,7 @@ secondary_keywords:
 
 ## المقترحات البصرية
 
-1. **الخط الزمني:** فبراير 2009 اختيار M-346 (48 طائرة) ← فبراير 2011 توقف المفاوضات ← 20 يناير 2021 توقيع خطابات F-35 ← 3 ديسمبر 2021 عقد رافال ← 14 ديسمبر 2021 تعليق F-35 ← 23 فبراير 2022 إعلان L-15 ← فبراير 2023 IDEX ← نوفمبر 2023 عقد 440 مليون دولار ← يناير 2025 أول رافال ← نوفمبر 2025 ظهور «فرسان الإمارات» بـL-15 ← يوليو 2026 فارنبورو ونيويورك ← سبتمبر 2026 موافقة F-35 للسعودية.
+1. **الخط الزمني:** فبراير 2009 اختيار M-346 (48 طائرة) ← فبراير 2011 توقف المفاوضات ← 20 يناير 2021 توقيع خطابات F-35 ← 3 ديسمبر 2021 عقد رافال ← 14 ديسمبر 2021 تعليق F-35 ← 23 فبراير 2022 إعلان L-15 ← فبراير 2023 IDEX ← نوفمبر 2023 عقد 440 مليون دولار ← يناير 2025 أول رافال ← نوفمبر 2025 ظهور «فرسان الإمارات» بـL-15 ← يوليو 2026 فارنبورو ونيويورك ← سبتمبر 2026 موافقة F-35 للسعودية ← ديسمبر 2026 «فرسان الإمارات» في معرض جوهاي.
 2. **خريطة:** الإمارات، مع أسهم الموردين (فرنسا للمقاتلات، الصين للمدرّبة، الولايات المتحدة معلّقة بخط منقّط) ومسار عروض الفريق (دبي ← فارنبورو ← نيويورك).
 3. **جدول الحزم:** جدول القسم 7 مع عمود «نوع الرقم».
 4. **رسم «من حلّ محل من؟»:**
@@ -218,6 +219,7 @@ secondary_keywords:
 - Aviation Week — UAE finalizes L-15 deal with CATIC (13 نوفمبر 2023، إعلان مجلس التوازن): https://ngtest.aviationweek.com/shownews/dubai-airshow/uae-finalizes-l-15-jet-trainer-deal-chinas-catic
 - Khaleej Times — Al Fursan at US Independence Day (يوليو 2026، بيان وزارة الدفاع): https://www.khaleejtimes.com/uae/aerial-team-us-independence-day-celebrations-july-4-2026
 - Dubai Eye — UAE receives first batch of Rafale (30 يناير 2025، بيان وزارة الدفاع): https://dubaieye1038.com/news/local/uae-receives-first-batch-of-rafale-fighter-jets
+- Shephard — UAE accepts first batch of F4 Rafale fighter jets (3 فبراير 2025): https://www.shephardmedia.com/news/air-warfare/uae-accepts-first-batch-of-f4-rafale-fighter-jets/
 
 **صحافة دفاعية**
 - Janes — UAE to buy Chinese jet trainer aircraft (23 فبراير 2022): https://www.janes.com/osint-insights/defence-news/defence/uae-to-buy-chinese-jet-trainer-aircraft
@@ -229,6 +231,8 @@ secondary_keywords:
 - This Is Flight — Al Fursan's MB-339s have already been replaced: https://thisisflight.net/?p=20451
 - Aviation Week — China's unlikely military aerospace debut in the US (2026): https://aviationweek.com/defense/aircraft-propulsion/debrief-chinas-unlikely-military-aerospace-debut-us
 - Khaleej Times — UAE jets at Farnborough 2026: https://www.khaleejtimes.com/uae/jets-displays-uk-farnborough-airshow-2026
+- China Minutes — Airshow China 2026: New Aircraft and Warships (7 ديسمبر 2026): https://chinaminutes.com/2026/12/07/airshow-china-2026-new-aircraft-warships
+- MigFlug — Al Fursan Lands in Zhuhai With Chinese L-15 Jets (ديسمبر 2026): https://migflug.com/afterburner/al-fursan-zhuhai-airshow-china-2026-l-15e-uae-aerobatic-team/
 - Defense Industry Daily — UAE orders PC-21 trainers: https://www.defenseindustrydaily.com/?p=5962
 - GlobalSecurity — UAE M-346: https://www.globalsecurity.org/military/world/gulf/uae-af-m-346.htm
 - Flightglobal — UAE reopens trainer talks: https://flightglobal.com/uae-reopens-trainer-talks/94103.article
@@ -245,3 +249,5 @@ secondary_keywords:
 
 ---
 *آخر تحقق من الحقائق: 10 نوفمبر 2026 (لا إعلان عن تفعيل خيار الـ36 أو تسليمات جديدة حتى هذا التاريخ). سيُحدَّث المقال عند تسليم الطائرات الخمس المتبقية، أو تفعيل خيار الـ36، أو دخول L-15 وحدات التدريب، أو استئناف محادثات F-35 الإماراتية.*
+
+*تحديث 2026-12-08: أُضيفت مشاركة «فرسان الإمارات» بسبع طائرات L-15 في معرض جوهاي (7–13 ديسمبر 2026)، وصُحّح وصف رافال: يناير 2025 كان قبولاً رسمياً في فرنسا، والتسليم إلى الإمارات مقرر نهاية 2026 دون تأكيد بعد. لا تغيير في وضع F-35 الإماراتية ولا في خيار الـ36 أو الطائرات الخمس المتبقية.*
