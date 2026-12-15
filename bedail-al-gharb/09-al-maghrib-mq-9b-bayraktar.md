@@ -6,7 +6,7 @@ series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 9
 format: "TÜRKİYE VS USA"
-facts_checked: 2026-09-30
+facts_checked: 2026-12-15
 slug: al-maghrib-mq-9b-bayraktar-al-musayyarat-al-turkiya
 seo_title: "المسيرات التركية في المغرب: هل حلّت Bayraktar محل MQ-9B الأمريكية؟"
 meta_description: "أُخطر الكونغرس في ديسمبر 2020 ببيع 4 مسيّرات MQ-9B للمغرب، ثم اشترت الرباط TB2 وAkıncı التركية. ما الذي وصل فعلاً، وما الذي ما زال ينتظر، وهل هو استبدال أم تنويع؟"
@@ -41,12 +41,14 @@ secondary_keywords:
 |---|---|---|
 | 4 × MQ-9B SeaGuardian + ذخائر (نحو مليار دولار) | إخطار غير رسمي للكونغرس، 11 ديسمبر 2020 (Reuters) | **موافَق عليه مبدئياً (APPROVED، مرحلة غير رسمية)** |
 | إخطار رسمي علني من DSCA بالصفقة | لم نعثر عليه. وفي مارس 2022 أفاد Middle East Eye بأن الكونغرس «لم يُخطَر رسمياً بعد» | **غير مثبت** |
-| عقد MQ-9B موقّع أو تسليم | لا دليل منشور حتى سبتمبر 2026 | **غير مثبت** |
+| عقد MQ-9B موقّع أو تسليم | لا دليل منشور حتى ديسمبر 2026 | **غير مثبت** |
+| إخطار أمريكي جديد للمغرب (25 نوفمبر 2026) | 62 مليون دولار لقطع غيار ودعم مركبات M-Series (الإرسال 26-87)، **لا يشمل مسيّرات** | **موافَق عليه (APPROVED)**، لا علاقة له بـ MQ-9B |
 | تعطيل برلماني أمريكي | Reuters (مارس 2021): أعضاء في الكونغرس يعطّلون البيع. رسالة 11 نائباً (مارس 2022) | **شرط سياسي مُبلَّغ عنه (REPORTED POLITICAL CONDITION)** |
 | 13 × Bayraktar TB2 (نحو 70 مليون دولار) | طلب أبريل 2021، أول تسليم سبتمبر 2021 | **مُسلَّم ← تشغيلي (DELIVERED / OPERATIONAL)** |
 | دفعة TB2 ثانية (6 مسيّرات) | Africa Intelligence عبر Morocco World News (ديسمبر 2021) | **مُبلَّغ عنه (REPORTED)** |
-| Bayraktar Akıncı | عقد 2023 وفق تقارير، أول دفعة فبراير 2025 وفق موقع FAR-Maroc شبه الرسمي | **مُسلَّم وفق تقارير غير رسمية**، العدد غير معلن |
-| مصنع Baykar في بنسليمان | فرع Atlas Defence مسجّل في 5 ديسمبر 2024، توظيف منذ فبراير 2026 | **قيد الإنشاء. التشغيل الفعلي غير مؤكد** |
+| Bayraktar Akıncı | عقد 2023 وفق تقارير، أول دفعة فبراير 2025 وفق موقع FAR-Maroc شبه الرسمي، ورصد في قاعدة بن جرير بحلول يونيو 2026 (Army Recognition) | **مُسلَّم وفق تقارير غير رسمية**، العدد غير معلن (جرد واحد يذكر 3 طائرات مطلوبة) |
+| مصنع Baykar في بنسليمان | فرع Atlas Defence مسجّل في 5 ديسمبر 2024، توظيف منذ فبراير 2026 | **قيد الإنشاء، والطبيعة متنازع عليها (إنتاج أم صيانة). التشغيل الفعلي غير مؤكد** |
+| ذخائر EDGE الإماراتية للمسيّرات (DS-16 وP-31) | عقد وُقّع في 9 أكتوبر 2026 في معرض مراكش الجوي، مع مذكرة تفاهم منفصلة لاستكشاف إنتاج محلي. القيمة والكميات والطائرات المستفيدة غير معلنة | **عقد مُبلَّغ عنه (CONTRACTED)**، والمذكرة ليست شراءً |
 | Wing Loong II الصينية | شراء أُفيد به في أكتوبر 2022، ورصد فوق العيون 2023 | **مُبلَّغ عنه (REPORTED)** |
 
 ---
@@ -110,9 +112,9 @@ secondary_keywords:
 
 ## 8. التسليم
 
-- **MQ-9B:** لا تسليم. وحتى سبتمبر 2026 تصف تقارير ثانوية المغرب بأنه «ينتظر» المسيّرات، دون ذكر عقد أو موعد.
+- **MQ-9B:** لا تسليم. وحتى ديسمبر 2026 لم نعثر على عقد أو موعد، وتصف تقارير ثانوية المغرب بأنه «ينتظر» المسيّرات.
 - **TB2:** أولى الدفعات في سبتمبر 2021 (بين 17 و24 سبتمبر حسب المصدر)، أي بعد نحو **خمسة أشهر** من الطلب.
-- **Akıncı:** أول دفعة في فبراير 2025 وفق FAR-Maroc، دون عدد.
+- **Akıncı:** أول دفعة في فبراير 2025 وفق FAR-Maroc، دون عدد رسمي. ويذكر جرد أورده Army Recognition (أكتوبر 2026) ثلاث طائرات مطلوبة، وهو رقم غير مؤكد.
 
 الفارق في **سرعة التسليم** هو أوضح معطى في هذه القصة: خمسة أشهر مقابل ما يقارب ست سنوات بلا تسليم.
 
@@ -124,8 +126,8 @@ secondary_keywords:
 
 | المشروع | ما هو معروف | التصنيف |
 |---|---|---|
-| **Baykar / Atlas Defence** (بنسليمان) | اتفاق استراتيجي ديسمبر 2024. الفرع مسجّل في 5 ديسمبر 2024 برأسمال 2.5 مليون درهم، ويملكه هالوك وسلجوق بيرقدار. نشاطه المعلن: تصميم وتصنيع وصيانة المسيّرات وقطع الغيار. توظيف أول فني وطيار اختبار في فبراير 2026 | **فرع مملوك لشركة أجنبية**، إنتاج + صيانة **مخطَّط**. التشغيل **غير مؤكد** حتى سبتمبر 2026 |
-| **BlueBird** (إسرائيل، تابعة لـ IAI)، بنسليمان | أعلن رئيسها التنفيذي في أبريل 2024 إنشاء منشأة. وتفيد تقارير نوفمبر 2025 بافتتاحها لإنتاج الذخيرة الجوالة SpyX مع تدريب مهندسين مغاربة | **تجميع وإنتاج محلي مُبلَّغ عنه (ASSEMBLY)** |
+| **Baykar / Atlas Defence** (بنسليمان) | اتفاق استراتيجي ديسمبر 2024. الفرع مسجّل في 5 ديسمبر 2024 برأسمال 2.5 مليون درهم، ويملكه هالوك وسلجوق بيرقدار. نشاطه المعلن: تصميم وتصنيع وصيانة المسيّرات وقطع الغيار. توظيف أول فني وطيار اختبار في فبراير 2026. ويرى Middle East Eye، نقلاً عن مصدر، أن الفرع أُنشئ أساساً **لصيانة** المسيّرات المبيعة سابقاً | **فرع مملوك لشركة أجنبية**، والطبيعة **متنازع عليها** (إنتاج أم صيانة). التشغيل **غير مؤكد** حتى ديسمبر 2026 |
+| **BlueBird** (إسرائيل، تابعة لـ IAI)، بنسليمان | أعلن رئيسها التنفيذي في أبريل 2024 إنشاء منشأة، ثم **تباطأ البناء** بعد اندلاع حرب غزة (Morocco World News). وتفيد تقارير نوفمبر 2025 بافتتاحها لإنتاج الذخيرة الجوالة SpyX مع تدريب فريق تقني مغربي | **افتتاح مُبلَّغ عنه (REPORTED)** بعد تعثّر. بدء الإنتاج الفعلي **غير مؤكد** |
 | ذخائر جوالة إسرائيلية بترخيص | صفقة 2021 وفق Oryx | **مُبلَّغ عنه** |
 
 تقول Yabiladi (أكتوبر 2025) نقلاً عن مصدر لم تسمّه إن مصنع Baykar سينتج «جيلاً جديداً» غير TB2. هذا **غير مؤكد**، ولم تعلن Baykar ولا الحكومة المغربية الطراز المستهدف.
@@ -144,8 +146,9 @@ secondary_keywords:
 |---|---|---|
 | تركيا | 6 × TB2 إضافية (2021)، ثم Akıncı (2023–2025)، ثم مصنع (2024–2026) | **مُبلَّغ عنه ← مُسلَّم جزئياً** |
 | الصين | Wing Loong II (2022)، TB-001K (مارس 2025، لم يُسلَّم وفق The Defense Post) | **مُبلَّغ عنه** |
-| إسرائيل | WanderB وThunderB (سبتمبر 2022)، مصنع BlueBird | **مُبلَّغ عنه** |
-| الولايات المتحدة | لا طلب مسيّرات جديد. لكن التعاون العسكري مستمر، ومنه مناورة African Lion 2026 | **لا تراجع في العلاقة** |
+| إسرائيل | WanderB وThunderB (سبتمبر 2022)، مصنع BlueBird. وعرضت Elbit مسيّرة Hermes 900 في معرض مراكش الجوي (أكتوبر 2026)، والعرض ليس طلباً جديداً | **مُبلَّغ عنه** |
+| الإمارات (EDGE) | عقد ذخائر موجّهة DS-16 وP-31 لأسطول المسيّرات القتالية (9 أكتوبر 2026) + مذكرة تفاهم للإنتاج المحلي | **عقد مُبلَّغ عنه**، والمذكرة ليست شراءً |
+| الولايات المتحدة | لا طلب مسيّرات جديد. لكن التعاون العسكري مستمر، ومنه مناورة African Lion 2026، وإخطار الكونغرس في 25 نوفمبر 2026 بصفقة محتملة بـ 62 مليون دولار لقطع غيار مركبات M-Series | **لا تراجع في العلاقة** |
 
 ## 14. ماذا يعني ذلك لسوق السلاح العربي؟
 
@@ -155,14 +158,14 @@ secondary_keywords:
 
 **ثالثاً: ليس «شرقاً مقابل غرب».** الرباط تشتري من إسرائيل والصين وتركيا وتنتظر أمريكا، وكلها في الوقت نفسه. هذا **تنويع مورّدين (BUYER DIVERSIFICATION)**.
 
-**رابعاً: المصنع هو الاختبار الحقيقي.** إذا بدأ مصنع بنسليمان الإنتاج فعلاً، يتحوّل المغرب من زبون إلى منصة إنتاج، في مدينة تستضيف أيضاً منشأة BlueBird الإسرائيلية.
+**رابعاً: المصنع هو الاختبار الحقيقي.** إذا بدأ مصنع بنسليمان الإنتاج فعلاً، يتحوّل المغرب من زبون إلى منصة إنتاج، في مدينة تستضيف أيضاً مشروع BlueBird الإسرائيلي الذي أُفيد بافتتاحه.
 
 ---
 
 ## أسئلة شائعة (FAQ)
 
 **هل اشترى المغرب مسيّرات MQ-9B الأمريكية؟**
-أُخطر الكونغرس بشكل غير رسمي في ديسمبر 2020 بصفقة 4 مسيّرات مع ذخائر بنحو مليار دولار. لم نعثر على عقد موقّع ولا على تسليم حتى سبتمبر 2026.
+أُخطر الكونغرس بشكل غير رسمي في ديسمبر 2020 بصفقة 4 مسيّرات مع ذخائر بنحو مليار دولار. لم نعثر على عقد موقّع ولا على تسليم حتى ديسمبر 2026. وإخطار نوفمبر 2026 الأمريكي للمغرب (62 مليون دولار) يخص قطع غيار مركبات، لا المسيّرات.
 
 **لماذا تأخرت صفقة MQ-9B؟**
 أفادت Reuters في مارس 2021 بأن أعضاء في الكونغرس يعطّلونها، وطالب 11 نائباً في 2022 بعدم بيع أسلحة هجومية للمغرب بسبب الصحراء الغربية. لا يوجد رفض رسمي من الإدارة.
@@ -174,7 +177,7 @@ secondary_keywords:
 وفق موقع FAR-Maroc شبه الرسمي، وصلت أول دفعة في فبراير 2025. العدد والقيمة غير معلنين.
 
 **هل تصنع Baykar المسيّرات في المغرب؟**
-أسّست فرعاً اسمه Atlas Defence في ديسمبر 2024، وتبني مصنعاً في بنسليمان، وبدأت التوظيف في 2026. لم نعثر على دليل بعدُ على إنتاج فعلي.
+أسّست فرعاً اسمه Atlas Defence في ديسمبر 2024، وتبني منشأة في بنسليمان، وبدأت التوظيف في 2026. وتختلف المصادر حول ما إذا كانت مصنعاً أم مركز صيانة. لم نعثر على دليل بعدُ على إنتاج فعلي.
 
 **هل يملك المغرب مسيّرات صينية؟**
 تفيد تقارير بشراء Wing Loong II في 2022، وبوجود Wing Loong I أهدتها الإمارات نحو 2020، وبصفقة TB-001K في 2025. لا توجد إعلانات رسمية مغربية.
@@ -186,7 +189,7 @@ secondary_keywords:
 
 ## المقترحات البصرية
 
-1. **الخط الزمني للأسطول المغربي حسب المورد:** 2014 Heron (إسرائيل) ← 2020 Harfang (فرنسا) وWing Loong I (هدية إماراتية) ← 10–11 ديسمبر 2020 التطبيع وإخطار MQ-9B ← مارس 2021 تقرير تعطيل الكونغرس ← أبريل 2021 طلب TB2 ← سبتمبر 2021 تسليم TB2 ← ديسمبر 2021 تقرير الدفعة الثانية ← مارس 2022 رسالة النواب الـ11 ← سبتمبر 2022 WanderB/ThunderB ← أكتوبر 2022 Wing Loong II ← 2023 عقد Akıncı (مُبلَّغ) ← ديسمبر 2024 Atlas Defence ← فبراير 2025 Akıncı ← مارس 2025 TB-001K (مُبلَّغ) ← نوفمبر 2025 مصنع BlueBird ← فبراير 2026 توظيف Baykar ← سبتمبر 2026: MQ-9B ما زالت غير مسلَّمة.
+1. **الخط الزمني للأسطول المغربي حسب المورد:** 2014 Heron (إسرائيل) ← 2020 Harfang (فرنسا) وWing Loong I (هدية إماراتية) ← 10–11 ديسمبر 2020 التطبيع وإخطار MQ-9B ← مارس 2021 تقرير تعطيل الكونغرس ← أبريل 2021 طلب TB2 ← سبتمبر 2021 تسليم TB2 ← ديسمبر 2021 تقرير الدفعة الثانية ← مارس 2022 رسالة النواب الـ11 ← سبتمبر 2022 WanderB/ThunderB ← أكتوبر 2022 Wing Loong II ← 2023 عقد Akıncı (مُبلَّغ) ← ديسمبر 2024 Atlas Defence ← فبراير 2025 Akıncı ← مارس 2025 TB-001K (مُبلَّغ) ← نوفمبر 2025 مصنع BlueBird ← فبراير 2026 توظيف Baykar ← 9 أكتوبر 2026 عقد ذخائر EDGE للمسيّرات ← 25 نوفمبر 2026 إخطار أمريكي (قطع غيار مركبات، لا مسيّرات) ← ديسمبر 2026: MQ-9B ما زالت غير مسلَّمة.
 2. **خريطة:** قواعد بن جرير والداخلة والعيون والمحبس، مع أيقونة المورد لكل طراز، وبنسليمان كموقع صناعي (Baykar + BlueBird).
 3. **جدول الحزم:** جدول القسم 7 مع عمود «نوع الرقم».
 4. **رسم «المورد الأصلي ← البديل»:**
@@ -218,6 +221,9 @@ secondary_keywords:
 - Le360 — La vente au Maroc des drones SeaGuardian bientôt examinée par le Congrès (مايو 2024): https://fr.le360.ma/politique/la-vente-au-maroc-des-drones-avances-seaguardian-bientot-examinee-par-le-congres-americain_F5QPMLCDJVC7PBN7GVMU6ZPEYQ/
 - Yabiladi — US Congress reviews Morocco drone sale (مايو 2024، **تنبيه:** يصف إخطار 2020 بأنه «عقد موقّع»، وهو ما لا تدعمه المصادر الأخرى): https://en.yabiladi.com/articles/details/149367/congress-reviews-morocco-drone-sale.html
 - Escudo Digital — Morocco now sources 24% of its arms from Israel (سبتمبر 2026): https://www.escudodigital.com/en/defense/africa/morocco-now-sources-24-arms-israel-inside-rapidly-expanding-military-alliance.html
+- وزارة الخارجية الأمريكية — Morocco: M-Series vehicle spare parts (ديسمبر 2026، الإرسال 26-87): https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/morocco-m-series-vehicle-spare-parts/
+- Military Africa — US clears $62 million support package for Morocco's armoured vehicle fleet (ديسمبر 2026): https://www.military.africa/2026/12/us-clears-62-million-morocco-m-series-vehicle-spare-parts/
+- Breaking Defense — In first, Israeli firms' delegation display at Morocco's Marrakech airshow (أكتوبر 2026): https://breakingdefense.com/2026/10/in-first-israeli-firms-delegation-display-at-moroccos-marrakech-airshow/
 
 **المسيّرات التركية**
 - Hespress — Morocco gets 1st batch of Turkish armed drones (سبتمبر 2021): https://en.hespress.com/27078-morocco-gets-1st-batch-of-turkish-armed-drones.html
@@ -227,6 +233,10 @@ secondary_keywords:
 - The Defense Post — Morocco receives first Turkish Bayraktar Akinci drones (فبراير 2025): https://thedefensepost.com/2025/02/06/morocco-bayraktar-akinci-drones-2/
 - Yabiladi — Baykar gearing up to launch production in Morocco (أكتوبر 2025): https://en.yabiladi.com/articles/details/179827/turkish-company-baykar-gearing-launch.html
 - Yabiladi — Baykar's factory in Morocco begins initial hiring (فبراير 2026): https://en.yabiladi.com/articles/details/188709/military-aerospace-baykar-s-factory-morocco.html
+- Morocco World News — Turkish Baykar begins recruiting for Benslimane drone facility (فبراير 2026، يذكر أيضاً تباطؤ مشروع BlueBird): https://www.moroccoworldnews.com/2026/02/279604/turkish-baykar-begins-recruiting-for-benslimane-drone-facility/
+- Middle East Eye — Baykar's Morocco drone investment isn't what it seems: https://www.middleeasteye.net/news/turkish-defense-baykars-morocco-drone-investment-isnt-what-it-seems
+- Army Recognition — Morocco expands drone strike capabilities with DS-16 and P-31 from UAE's EDGE (أكتوبر 2026، يتضمن جرد Akıncı وTB2): https://www.armyrecognition.com/news/aerospace-news/2026/morocco-expands-drone-strike-capabilities-with-ds-16-and-p-31-precision-weapons-from-uaes-edge-group
+- Quwa — EDGE signs Morocco drone weapons deal and production MoU (أكتوبر 2026): https://quwa.org/united-arab-emirates/edge-signs-morocco-drone-weapons-deal-and-production-mou/
 
 **المسيّرات الإسرائيلية والصينية والأسطول**
 - Oryx — Operating from the shadows: Morocco's UAV fleet (أكتوبر 2021): https://www.oryxspioenkop.com/2021/10/operating-from-shadows-moroccos-uav.html
@@ -240,4 +250,6 @@ secondary_keywords:
 - The New Humanitarian — Morocco–Sahrawi drone attacks (مايو 2023): https://www.thenewhumanitarian.org/news-feature/2023/05/17/morocco-sahrawi-drone-attacks
 
 ---
-*آخر تحقق من الحقائق: 30 سبتمبر 2026. سيُحدَّث المقال عند صدور إخطار رسمي من DSCA أو عقد لمسيّرات MQ-9B، أو إعلان رسمي عن بدء الإنتاج في مصنع بنسليمان، أو كشف عدد مسيّرات Akıncı المسلَّمة.*
+*آخر تحقق من الحقائق: 15 ديسمبر 2026. سيُحدَّث المقال عند صدور إخطار رسمي من DSCA أو عقد لمسيّرات MQ-9B، أو إعلان رسمي عن بدء الإنتاج في مصنع بنسليمان، أو كشف عدد مسيّرات Akıncı المسلَّمة.*
+
+تحديث 2026-12-15: لا عقد ولا تسليم لـ MQ-9B حتى الآن؛ أُضيف إخطار 25 نوفمبر 2026 الأمريكي (62 مليون دولار، قطع غيار مركبات لا مسيّرات)، وعقد ذخائر EDGE الإماراتية للمسيّرات (أكتوبر 2026)، وجرد Akıncı غير المؤكد؛ ووُصفت طبيعة مشروع Baykar بأنها متنازع عليها، ومشروع BlueBird بأنه افتتاح مُبلَّغ عنه بعد تعثّر، اتساقاً مع الحلقة 21.
