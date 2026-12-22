@@ -259,10 +259,10 @@ Procurement status vocabulary: RUMOURED · REPORTED · EVALUATED · REQUESTED ·
 | 40 | `40-kanada-wa-mudarraat-lav-al-saudia.md` | 2027-06-16 06:00 UTC | 16731 |
 | 41 | `41-italia-wa-waqf-tasdir-al-qanabil.md` | 2027-06-23 06:00 UTC | 16733 |
 | 42 | `42-al-urdun-ma-tasnauhu-al-sinaa-al-difaiya.md` | 2027-06-30 06:00 UTC | 18674 |
-| 43 | `43-safaqat-al-tawari-al-amrikiya-baad-harb-iran.md` | 2027-07-07 06:00 UTC (planned) | — READY TO PUBLISH (DA_AUTH not set) |
-| 44 | `44-al-iraq-baad-harb-iran-al-difaa-al-jawwi.md` | 2027-07-14 06:00 UTC (planned) | — READY TO PUBLISH (DA_AUTH not set) |
+| 43 | `43-safaqat-al-tawari-al-amrikiya-baad-harb-iran.md` | 2027-07-07 06:00 UTC | 24725 |
+| 44 | `44-al-iraq-baad-harb-iran-al-difaa-al-jawwi.md` | 2027-07-14 06:00 UTC | 24727 |
 
-New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-07-07 (#43 and #44 waiting for DA_AUTH)**.
+New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-07-21**.
 
 ## Weekly run log
 
@@ -285,7 +285,8 @@ New articles continue **weekly on Wednesdays at 06:00 UTC; next free slot 2027-0
 - **2026-12-08 (user request):** Pushed #7 refresh to post 10310 (`--update`) and scheduled #42 as post 18674 (2027-06-30).
 - **2026-12-15 (weekly routine):** Wrote #43 (US arms approvals since the Iran war: $69bn incl. Israel per the Lead IG report of 8 Dec 2026; emergency determinations $25.32bn Jan–Jun; reframed: the war deepened US reliance, Korea/Ukraine/UK are add-on layers). Refreshed #9 (publishes 2026-12-16): 25 Nov $62m M-series spares notice, EDGE DS-16/P-31 munitions contract (9 Oct 2026), Akıncı sightings, Atlas Defence/BlueBird aligned with #21; still no MQ-9B contract. Refreshed #23: UNSC res. 2841 (11 Dec 2026, 15–0) extends the Darfur regime to 12 Feb 2027 unchanged; drone curbs dropped. WordPress NOT updated for #9 (post 10314) or #23 (post 15780), #43 NOT scheduled: DA_AUTH not set. Follow-ups: re-check Darfur regime after 12 Feb 2027 and `--update` #23 before it publishes 17 Feb 2027; #21 (publishes 2027-02-03) still calls BlueBird stalled — add the reported Nov 2025 opening.
 - **2026-12-22 (weekly routine):** Wrote #44 Iraq air defence after the Iran war (reframed: Baghdad denied Trump's 10 Dec S-400 claim on 12 Dec; Cheongung II CONTRACTED 2024, no delivery confirmed; 20 Turkish systems REPORTED, type unconfirmed; gap caused by agreed coalition withdrawal 30 Sep 2026, not a Western denial). Refreshed #11 (publishes 2026-12-23): J-10C/KJ-500 still REPORTED; Chinese EW (CHL-906) documented via MND photo → DELIVERED; CM-302 coastal missile firing 10 Nov 2026 REPORTED (type); HQ-17 REPORTED (single weak source); HQ-9B RUMOURED. Fixed #21 (publishes 2027-02-03): BlueBird opening reported Nov 2025, production unconfirmed; Atlas Defence wording aligned with #9. WordPress NOT updated for #11 (post 10318) or #21 (post 14917); #43, #44 NOT scheduled: DA_AUTH not set. Idea for a #43 refresh: US approval (18/21 Dec 2026) of a possible ~$12bn Saudi missile-warning/satcom sale.
+- **2026-12-22 (user request):** `--update` pushed for #11 (10318), #9 (10314, already live since 16 Dec), #21 (14917), #23 (15780). Scheduled #43 (24725, 2027-07-07) and #44 (24727, 2027-07-14).
 
 ## Next run
 
-Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #45 onward (planned 2027-07-21 once #43–#44 are scheduled, then weekly). **Before 2027-02-17:** re-check the Darfur regime after its 12 Feb 2027 expiry (res. 2841) and run `--update` on #23. **Before 2027-02-03:** `--update` #21 on WordPress (BlueBird fix done in repo 2026-12-22). Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
+Each weekly run should (a) refresh facts in the article due to publish next, and (b) research ONE new topic for slot #45 onward (planned 2027-07-21, then weekly). **Before 2027-02-17:** re-check the Darfur regime after its 12 Feb 2027 expiry (res. 2841) and run `--update` on #23. Candidates: Libya Panel interim report (Dec 2026) follow-up; Saudi National Guard ground modernisation (only if a contract is announced); Saudi KAAN participation (only if signed); Bahrain after the 2026 Iran war; Jordan local industry (JODDB); Iraq JF-17 (only if beyond reports).
