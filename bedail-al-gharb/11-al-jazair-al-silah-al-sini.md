@@ -6,7 +6,7 @@ series: بدائل الغرب (Western Alternatives)
 series_code: AMBARGO DELENLER
 article_no: 11
 format: "WHO REPLACED WHOM?"
-facts_checked: 2026-09-30
+facts_checked: 2026-12-22
 slug: al-jazair-al-silah-al-sini-al-mawrid-al-thani-baad-rusia
 seo_title: "الجزائر والسلاح الصيني: هل أصبحت الصين المورد الثاني بعد روسيا؟"
 meta_description: "بيانات SIPRI تضع الصين في المرتبة الثانية بين موردي السلاح للجزائر (27%) بعد روسيا (39%). ما المؤكد من الكورفيتات والمسيّرات والمدفعية الصينية، وما الذي يبقى تقارير، ولماذا لا يوجد هنا قيد غربي؟"
@@ -50,9 +50,12 @@ secondary_keywords:
 | 4 مسيّرات WJ-700 | «مصادر جزائرية» مارس 2024 | **مُبلَّغ عنه (REPORTED)** |
 | مدافع PLZ-45 ذاتية الحركة (نحو 54) | صور 2014 ومصادر مفتوحة | **مُسلَّم (DELIVERED)** |
 | مدفع SH-15 | لم نعثر على دليل | **غير موثّق** |
-| منظومة HQ-9 / FD-2000 | لم نعثر على دليل | **غير موثّق** |
+| منظومة HQ-9 / FD-2000 | ادعاء Military Watch (سبتمبر 2026) بوجود HQ-9B في الخدمة، دون مصدر أو صورة مؤرَّخة | **شائعة (RUMOURED)**، غير موثّق |
+| منظومة HQ-17 قصيرة المدى | تقرير Military Watch (سبتمبر 2026) وصور بتمويه يشبه الجزائري، بلا تأكيد رسمي | **مُبلَّغ عنه (REPORTED)**، مصدر واحد ضعيف |
+| منظومة الحرب الإلكترونية CHL-906 (ELINC) | صورة نشرتها وزارة الدفاع الوطني (مايو 2023) | **مُسلَّم (DELIVERED)** |
+| صاروخ ساحلي مضاد للسفن يُرجَّح أنه CM-302 | رماية في تمرين بحري قرب وهران (10 نوفمبر 2026)؛ التعريف بالطراز من الإعلام لا من الوزارة | **مُبلَّغ عنه (REPORTED)** كطراز |
 | صواريخ SY-400 الباليستية | محادثات 2022 | **مُبلَّغ عنه كمحادثات (REPORTED)** |
-| 40 مقاتلة J-10C و4–5 طائرات إنذار KJ-500 | تقارير يونيو 2026، بلا تأكيد رسمي | **مُبلَّغ عنه (REPORTED)** |
+| 30–40 مقاتلة J-10C/J-10CE و3–5 طائرات إنذار KJ-500 | تقارير يونيو–سبتمبر 2026، بلا تأكيد رسمي حتى ديسمبر 2026 | **مُبلَّغ عنه (REPORTED)** |
 | مسيّرات Anka-S وAksungur التركية | تقارير 2022–2023 بلا تأكيد رسمي | **مُبلَّغ عنه (REPORTED)** |
 | رفض غربي دفع الجزائر إلى الصين | لا يوجد دليل | **غير مثبت** |
 
@@ -65,7 +68,8 @@ secondary_keywords:
 - **البحرية:** ثلاث كورفيتات C28A (عدفر، الفاتح، الزاجر) بعقد في 2012، ثم طلبية كورفيتات Type 056 في يونيو 2020 ([UPI](http://www.upi.com/Defense-News/2016/03/15/Algeria-receives-second-Chinese-built-corvette/4881458070499/)؛ [Maritime Executive](https://maritime-executive.com/article/algeria-plans-to-revive-shipbuilding-as-defense-industry-grows)).
 - **المسيّرات:** CH-3 وCH-4 ثم Wing Loong II، مع تقارير عن CH-5 وWJ-700.
 - **المدفعية:** PLZ-45 ذاتية الحركة، ومدافع WA-021 المقطورة وراجمات SR-5، بحسب ما تذكره [Defence24](https://defence24.pl/polityka-obronna/algieria-kupi-systemy-rakietowe-z-chin).
-- **الحرب الإلكترونية:** منظومة صينية أوردها موقع Mena Defense في 2022، مع اعتراف بأن توثيقها «ضعيف جداً» ([Hespress FR](https://fr.hespress.com/242321-242321.html)).
+- **الحرب الإلكترونية:** منظومة صينية أوردها موقع Mena Defense في 2022، مع اعتراف بأن توثيقها «ضعيف جداً» ([Hespress FR](https://fr.hespress.com/242321-242321.html)). لكن صورة نشرتها وزارة الدفاع الوطني في مايو 2023 أظهرت مكوّنات منظومة CHL-906 من شركة ELINC الصينية في تمرين بالناحية العسكرية الثالثة، وكانت الجزائر تشغّل قبلها منظومة الاستخبارات الإلكترونية DWL-002 ([Janes](https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/algeria-confirms-acquisition-of-another-chinese-electronic-warfare-system)).
+- **الدفاع الساحلي:** في 10 نوفمبر 2026 أطلق الجيش الجزائري صاروخاً ساحلياً مضاداً للسفن قرب وهران في تمرين بحري. لم تسمّ الوزارة الطراز، ورجّحت وسائل إعلام من الصور أنه CM-302، النسخة التصديرية من YJ-12 الصيني ([La Nouvelle Tribune](https://lanouvelletribune.info/2026/11/algerie-larmee-teste-le-missile-chinois-cm-302-concu-pour-neutraliser-les-navires-de-guerre/)؛ [SCMP](https://www.scmp.com/news/china/military/article/3374321/algeria-test-fires-apparent-chinese-yj-12-supersonic-missile-mediterranean-drill)). التعريف بالطراز **مُبلَّغ عنه** لا رسمي.
 
 ويُلاحظ أن SIPRI صنّفت أهم واردات الجزائر في 2020–2024 إلى مركبات مدرعة (33%) وطائرات (29%) وسفن (21%). والصين حاضرة في الفئتين الأخيرتين عبر المسيّرات والكورفيتات، بينما تبقى المركبات المدرعة مجالاً روسياً وألمانياً في الأساس.
 
@@ -108,7 +112,7 @@ secondary_keywords:
 - **C28A:** دخلت الثلاث الخدمة بين نوفمبر 2015 وأغسطس 2016.
 - **SIPRI:** تؤكد تسليم **ست مسيّرات مسلّحة صينية** إلى الجزائر في 2020–2024، دون تحديد الطراز.
 
-في الطيران القتالي، **لم يُختَر شيء بعد رسمياً**. تقارير J-10C وKJ-500 ظهرت في منتصف يونيو 2026، ولم تؤكدها بكين أو الجزائر ([Defence24](https://defence24.com/armed-forces/china-enters-algerias-air-force)).
+في الطيران القتالي، **لم يُختَر شيء بعد رسمياً**. تقارير J-10C وKJ-500 ظهرت في منتصف يونيو 2026، ولم تؤكدها بكين أو الجزائر ([Defence24](https://defence24.com/armed-forces/china-enters-algerias-air-force)). وتحدثت تقارير لاحقة عن «مفاوضات أو وضع اللمسات الأخيرة» على 30–40 مقاتلة J-10CE و3–5 طائرات KJ-500 ([Defence Security Asia](https://defencesecurityasia.com/en/algeria-j10ce-kj500-china-fighter-deal-russia-mediterranean/)، أغسطس 2026؛ [Armada International](https://www.armadainternational.com/2026/09/china-targets-north-african-air-forces/)، سبتمبر 2026)، لكنها لم تذكر مصدراً رسمياً، ولم نعثر حتى 22 ديسمبر 2026 على إعلان توقيع من أي من البلدين.
 
 ## 6. ماذا شملت الصفقات؟
 
@@ -161,10 +165,11 @@ secondary_keywords:
 
 | الجهة | ما حدث | التصنيف |
 |---|---|---|
-| J-10C (40) وKJ-500 (4–5) | تقارير يونيو 2026، «محادثات» وفق Meta-Defense | **مُبلَّغ عنه (REPORTED)** |
+| J-10C/J-10CE (30–40) وKJ-500 (3–5) | تقارير يونيو–سبتمبر 2026، «محادثات» أو «وضع اللمسات الأخيرة»، بلا إعلان توقيع | **مُبلَّغ عنه (REPORTED)** |
 | SY-400 | محادثات مع Norinco بعد معرض تشوهاي 2022 | **مُبلَّغ عنه** |
 | CH-5 | تقارير يناير 2022 | **مُبلَّغ عنه** |
-| HQ-9 / SH-15 | لم نعثر على مصدر | **غير موثّق**، ولا نذكرهما كصفقات |
+| HQ-9 / SH-15 | لم نعثر على مصدر موثوق (ادعاء HQ-9B في Military Watch بلا سند) | **غير موثّق**، ولا نذكرهما كصفقات |
+| HQ-17 | تقرير Military Watch (سبتمبر 2026) بلا تأكيد رسمي | **مُبلَّغ عنه (REPORTED)** |
 
 **وماذا عن روسيا؟** استمرت طلبات Su-35 وSu-57 في الفترة نفسها، وهذا موضوع الحلقة 4. أي أن الطلب الصيني الجديد **يوازي** الطلب الروسي ولا يلغيه.
 
@@ -191,10 +196,10 @@ secondary_keywords:
 نعم في بيانات SIPRI للفترتين 2020–2024 و2021–2025. لكن الأرقام قد تقلّل حجم الصفقات الروسية.
 
 **ما الأسلحة الصينية المؤكدة في الجزائر؟**
-كورفيتات C28A الثلاث، كورفيت Type 056 واحدة، مسيّرات Wing Loong II وCH-3/CH-4، ومدافع PLZ-45.
+كورفيتات C28A الثلاث، كورفيت Type 056 واحدة، مسيّرات Wing Loong II وCH-3/CH-4، ومدافع PLZ-45، ومنظومة الحرب الإلكترونية CHL-906.
 
 **هل اشترت الجزائر مقاتلات J-10C؟**
-لا يوجد تأكيد رسمي. التقارير (يونيو 2026) تتحدث عن محادثات لشراء 40 طائرة وتسليم يبدأ في 2027.
+لا يوجد تأكيد رسمي حتى ديسمبر 2026. التقارير (يونيو–سبتمبر 2026) تتحدث عن محادثات لشراء 30–40 طائرة وتسليم يبدأ في 2027.
 
 **هل تملك الجزائر منظومة HQ-9 الصينية؟**
 لم نعثر على مصدر موثوق يؤكد ذلك.
@@ -209,7 +214,7 @@ secondary_keywords:
 
 ## المقترحات البصرية
 
-1. **الخط الزمني:** 2012 عقد C28A ← 2014 صور PLZ-45 ← 2015–2016 تشغيل C28A ← يونيو 2020 طلبية Type 056 ← سبتمبر 2021 تقرير Wing Loong II ← يناير 2022 تقرير CH-5 ← أكتوبر 2022 تقرير Aksungur ← نوفمبر 2022 محادثات SY-400 ← فبراير 2023 تقرير Anka-S ← مارس 2023 تسليم «المتصدي» ← مايو 2023 صور Wing Loong II ← مارس 2024 تقرير WJ-700 ← نوفمبر 2024 عرض Iskander-E ← نوفمبر 2025 أول Su-57 (الحلقة 4) ← مارس 2026 SIPRI (27%) ← يونيو 2026 تقارير J-10C/KJ-500 ← 2027 تسليم مفترض.
+1. **الخط الزمني:** 2012 عقد C28A ← 2014 صور PLZ-45 ← 2015–2016 تشغيل C28A ← يونيو 2020 طلبية Type 056 ← سبتمبر 2021 تقرير Wing Loong II ← يناير 2022 تقرير CH-5 ← أكتوبر 2022 تقرير Aksungur ← نوفمبر 2022 محادثات SY-400 ← فبراير 2023 تقرير Anka-S ← مارس 2023 تسليم «المتصدي» ← مايو 2023 صور Wing Loong II ← مارس 2024 تقرير WJ-700 ← نوفمبر 2024 عرض Iskander-E ← نوفمبر 2025 أول Su-57 (الحلقة 4) ← مارس 2026 SIPRI (27%) ← يونيو 2026 تقارير J-10C/KJ-500 ← نوفمبر 2026 رماية صاروخ ساحلي يُرجَّح أنه CM-302 ← 2027 تسليم مفترض.
 2. **خريطة:** الجزائر في المركز، بأسهم من روسيا (عريض، مؤكد)، الصين (متوسط، مؤكد)، ألمانيا (متوسط، مؤكد)، تركيا (منقّط، مُبلَّغ عنه). والمغرب بجانبها بأسهم من الولايات المتحدة وإسرائيل والصين (FD-2000B).
 3. **رسم بياني:** حصة روسيا مقابل الصين في ثلاث دورات SIPRI (2019–23 / 2020–24 / 2021–25)، مع تعليق «حصص من حجم متراجع 78%».
 4. **رسم «من حلّ محلّ من؟»:**
@@ -252,12 +257,18 @@ secondary_keywords:
 - Defence Network — المغرب وFD-2000B/HQ-9: https://defence-network.com/marokko-zweifel-hq-9-schwache-leistung/
 - Hespress FR — منظومة حرب إلكترونية صينية (يناير 2022): https://fr.hespress.com/242321-242321.html
 - Janes — Algeria parades Iskander missile launchers: https://www.janes.com/defence-intelligence-insights/defence-news/land/algeria-parades-iskander-missile-launchers
+- Janes — Algeria confirms acquisition of another Chinese electronic warfare system (مايو 2023): https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/algeria-confirms-acquisition-of-another-chinese-electronic-warfare-system
+- La Nouvelle Tribune — رماية CM-302 المرجّحة (نوفمبر 2026): https://lanouvelletribune.info/2026/11/algerie-larmee-teste-le-missile-chinois-cm-302-concu-pour-neutraliser-les-navires-de-guerre/
+- SCMP — Algeria test-fires apparent Chinese YJ-12 (نوفمبر 2026): https://www.scmp.com/news/china/military/article/3374321/algeria-test-fires-apparent-chinese-yj-12-supersonic-missile-mediterranean-drill
+- Military Watch — HQ-17 (سبتمبر 2026، مصدر ضعيف بلا تأكيد رسمي): https://militarywatchmagazine.com/article/algeria-strengthens-chinese-origin-air-defence-hq17
 
 **تقارير J-10C وKJ-500 (غير مؤكدة رسمياً)**
 - Military Africa (يونيو 2026): https://www.military.africa/2026/06/algeria-set-to-acquire-chinese-aircrafts/
 - Meta-Defense (30 يونيو 2026): https://meta-defense.fr/en/2026/06/30/algeria-discusses-40-chengdu-j-10-and-kj-500/
 - Atalayar (24 يونيو 2026): https://www.atalayar.com/en/articulo/politics/china-challenges-the-russian-monopoly-in-algeria-with-the-j-10c-and-kj-500/20260624130953227013.html
 - Defence24 — China enters Algeria's air force (22 يونيو 2026): https://defence24.com/armed-forces/china-enters-algerias-air-force
+- Defence Security Asia — Algeria's Reported J-10CE Deal (9 أغسطس 2026): https://defencesecurityasia.com/en/algeria-j10ce-kj500-china-fighter-deal-russia-mediterranean/
+- Armada International — China targets North African air forces (11 سبتمبر 2026): https://www.armadainternational.com/2026/09/china-targets-north-african-air-forces/
 
 **روسيا والعقوبات والتحليل**
 - Defense News — Russian stealth jets have arrived in North Africa (فبراير 2026): https://defensenews.com/global/europe/2026/02/10/russian-stealth-jets-have-arrived-in-north-africa-as-filmed-by-algerian-potato-farmer
@@ -269,4 +280,6 @@ secondary_keywords:
 - Defence Industry Europe — Algeria orders six Aksungur UAVs (أكتوبر 2022): https://defence-industry.eu/algeria-orders-six-turkish-aksungur-uavs-from-turkish-aerospace/
 
 ---
-*آخر تحقق من الحقائق: 30 سبتمبر 2026. سيُحدَّث المقال عند تأكيد رسمي لصفقة J-10C/KJ-500، أو صدور بيانات SIPRI لعام 2027، أو ظهور دليل على تسليم مسيّرات تركية أو بناء كورفيت Type 056 في الجزائر.*
+*آخر تحقق من الحقائق: 22 ديسمبر 2026. سيُحدَّث المقال عند تأكيد رسمي لصفقة J-10C/KJ-500، أو صدور بيانات SIPRI لعام 2027، أو ظهور دليل على تسليم مسيّرات تركية أو بناء كورفيت Type 056 في الجزائر.*
+
+*تحديث 2026-12-22: لا تأكيد رسمي لصفقة J-10C/KJ-500 حتى الآن (تقارير لاحقة تذكر 30–40 J-10CE و3–5 KJ-500، والحالة باقية «مُبلَّغ عنه»)؛ تصحيح وضع الحرب الإلكترونية بإضافة CHL-906 المؤكدة بصورة وزارة الدفاع (2023)؛ إضافة رماية الصاروخ الساحلي المرجّح أنه CM-302 (نوفمبر 2026) وتقرير HQ-17 وادعاء HQ-9B غير المسند. لا تغيير في أرقام SIPRI.*
